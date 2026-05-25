@@ -1,0 +1,3 @@
+[console_scripts]
+image-classifier-app = image_classification_app.server:main
+image-classifier-pipeline = image_classification.cli:main
